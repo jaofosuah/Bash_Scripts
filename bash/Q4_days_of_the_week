@@ -1,0 +1,43 @@
+#!/bin/bash
+
+# Days of the week from 1-7
+read -p "Enter a number between 1 and 7 : " day_num
+
+# Check if the input is 1
+if [ "$day_num" -eq 1 ];
+then
+    echo "Today is Sunday"
+
+# Check if the input is 2
+elif [ "$day_num" -eq 2 ];
+then
+    echo "Today is Monday"
+
+# Check if the input is 3
+elif [ "$day_num" -eq 3 ];
+then
+    echo "Today is Tuesday"
+
+# Check if the input is 4
+elif [ "$day_num" -eq 4 ];
+then
+    echo "Today is Wednesday"
+
+# Check if the input is 5
+elif [ "$day_num" -eq 5 ];
+then
+    echo "Today is Thursday"
+
+# Check if the input is 6
+elif [ "$day_num" -eq 6 ];
+then
+    echo "Today is Friday"
+
+# Check if the input is 7
+elif [ "$day_num" -eq 7 ];
+then
+    echo "Today is Saturday"
+
+else
+    echo "Invalid input"
+fi

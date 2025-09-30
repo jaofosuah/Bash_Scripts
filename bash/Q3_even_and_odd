@@ -1,0 +1,12 @@
+#!/bin/bash
+
+# Prompt for an integer
+read -p "Enter an integer: " num
+
+# The modulo operator '%' gives the remainder of a division.
+# A number is even if the remainder when divided by 2 is 0.
+if (( num % 2 == 0 )); then
+    echo "Even"
+else
+    echo "Odd"
+fi
